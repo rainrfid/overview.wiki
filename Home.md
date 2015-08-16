@@ -1,4 +1,3 @@
-# Introduction
 As defined on the [RAIN RFID website](http://www.rainrfid.org), RAIN RFID is 'a wireless technology that connects billions of everyday items to the internet, enabling businesses and consumers to identify, locate, authenticate, and engage each item. RAIN technology is based on a UHF RFID protocol standard developed by GS1 and ISO.'. This wiki is written as a primer and introduction to the technology for developers that are going to write software and build applications around RAIN RFID.
 
 # High-level overview
