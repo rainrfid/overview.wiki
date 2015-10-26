@@ -4,3 +4,6 @@ As defined on the [RAIN RFID website](http://www.rainrfid.org), RAIN RFID is 'a 
 When using RAIN RFID, _items_ are equipped with RFID _tags_ (which are either attached or embedded). RFID _readers_ are able to 'read' those tags, over both a short or long range (up to 10 meters). The tags store information on the items and/or other information, but can also optionally house embedded sensors (like humidity or temperature sensors). The reader is able to extract this information for thousands of tags at a time, even without 'seeing' the tags. A _software_ application processes the data from the reader, stores it and can use it to engage in other actions - over a local or global _network_.
 
 ![RAIN RFID overview](http://rainrfid.org/wp-content/uploads/2015/07/diagram-U-shape-New-800x554.png)
+
+# Table of contents
+[1. Reading the tags]
