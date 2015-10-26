@@ -6,4 +6,4 @@ When using RAIN RFID, _items_ are equipped with RFID _tags_ (which are either at
 ![RAIN RFID overview](http://rainrfid.org/wp-content/uploads/2015/07/diagram-U-shape-New-800x554.png)
 
 # Table of contents
-[1. Reading the tags]
+[1. Reading the tags](1. Reading the tags)
