@@ -7,3 +7,6 @@ When using RAIN RFID, _items_ are equipped with RFID _tags_ (which are either at
 
 # Table of contents
 [1. Reading the tags](1. Reading the tags)
+[2. The protocol](2. The protocol)
+[3. The physics](3. The physics)
+[4. Data stored on the tags](4. Data stored on the tags)
